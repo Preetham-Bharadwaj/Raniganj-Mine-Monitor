@@ -1,0 +1,16 @@
+{
+    "study_area": "Raniganj",
+    "start_date": "20240104",
+    "end_date": "20240527",
+    "acquisitions": 12,
+    "interferograms": 21,
+    "resolution_m": 40,
+    "reliable_coverage": 86.25856764473694,
+    "mean_temporal_coherence": 0.8428946137428284,
+    "min_velocity": -95.25990295410156,
+    "max_velocity": 127.71292114257812,
+    "min_displacement": -47.44920349121094,
+    "total_bowls": 35,
+    "bowl_area_hectares": 316.32,
+    "high_susceptibility_hectares": 177.12
+}
